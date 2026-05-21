@@ -1,0 +1,12 @@
+automate Auto { #declaration de l'automate
+    alphabet = {a, b, c}; #déclarations des alphabets
+    etats = {A, B, C}; #déclaration des états
+    initial = A; #spécification de l’état initial
+    finaux = {B}; #spécification des états finaux
+    transitions = { #déclaration des transitions
+        A : a -> B; #premiére transition
+        B : b -> C; #deuxieme transition
+        C : c -> A; #troisieme transition
+    }; 
+} #fin du bloc de déclaration de l'automate Auto
+verifier Auto "abca";
